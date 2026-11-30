@@ -20,7 +20,30 @@ A detail-oriented Software Engineer and GenAI Evangelist passionate about buildi
 
 ## Technical Skills
 
-![Technical Skills](https://skillicons.dev/icons?i=py,js,java,react,nextjs,flask,nodejs,docker,linux)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge)
+![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge)
+![Google Cloud](https://img.shields.io/badge/Google%20Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
+
+![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white)
+![Cursor](https://img.shields.io/badge/Cursor-000000?style=for-the-badge&logo=cursor&logoColor=white)
+![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge)
+![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+
+---
+
+## Certificates
+
+- [Claude Certified Architect - Professional](https://www.credly.com/badges/0ead47f6-cf83-4513-81c3-6dd25cd4291d)
+- [Databricks Certified Generative AI Engineer Associate](https://credentials.databricks.com/4828045b-21ec-4f68-92bd-d9a3f02cc612)
+- [Google Cloud Certified Generative AI Leader](https://www.credly.com/badges/11e20051-d8b9-4520-8906-9d90dcd0db40)
+- [Microsoft Certified: Azure AI Fundamentals](https://learn.microsoft.com/en-us/users/busycaesar/credentials/e484210d8c19cdc9)
+- [AWS Certified Solutions Architect - Associate](https://www.linkedin.com/in/busycaesar/overlay/Certifications/626432869/treasury/?profileId=ACoAADdM8ZUBXq6dJnI6rB2khokX2wT_nRGa-UI)
+- [AWS Certified Cloud Practitioner](https://www.linkedin.com/in/busycaesar/overlay/Certifications/1624528223/treasury/?profileId=ACoAADdM8ZUBXq6dJnI6rB2khokX2wT_nRGa-UI)
 
 ---
 
@@ -44,22 +67,48 @@ Always-Readme is a GitHub Action that uses AI to automatically keep your README.
 
 ---
 
-## Certificates
+## Latest Speaking Engagements
 
-- [Claude Certified Architect - Professional](https://www.credly.com/badges/0ead47f6-cf83-4513-81c3-6dd25cd4291d)
-- [Databricks Certified Generative AI Engineer Associate](https://credentials.databricks.com/4828045b-21ec-4f68-92bd-d9a3f02cc612)
-- [Google Cloud Certified Generative AI Leader](https://www.credly.com/badges/11e20051-d8b9-4520-8906-9d90dcd0db40)
-- [Microsoft Certified: Azure AI Fundamentals](https://learn.microsoft.com/en-us/users/busycaesar/credentials/e484210d8c19cdc9)
-- [AWS Certified Solutions Architect - Associate](https://www.linkedin.com/in/busycaesar/overlay/Certifications/626432869/treasury/?profileId=ACoAADdM8ZUBXq6dJnI6rB2khokX2wT_nRGa-UI)
-- [AWS Certified Cloud Practitioner](https://www.linkedin.com/in/busycaesar/overlay/Certifications/1624528223/treasury/?profileId=ACoAADdM8ZUBXq6dJnI6rB2khokX2wT_nRGa-UI)
+<!-- SPEAKING-SESSIONS-LIST:START -->
+
+- [DeveloperWeek 2027](https://www.developerweek.com/) ![upcoming](assets/blinking-upcoming.svg)
+- [Gen AI and Agentic AI - Full day Hands on Workshop with Certificate](https://gdg.community.dev/events/details/google-gdg-cloud-toronto-presents-gen-ai-and-agentic-ai-full-day-hands-on-workshop-with-certificate/)
+- [TechTalk (In-Person) - November 2026](https://guild.host/events/techtalk-inperson-november-mdyshj)
+- [DevFest Toronto: Build, Secure, Scale: Developers and Builders in the Agentic Era](http://gdg.community.dev/events/details/google-gdg-toronto-presents-devfest-toronto-build-secure-scale-developers-and-builders-in-the-agentic-era-1/cohost-gdg-toronto/)
+- [DevFest MTL '26](https://devfest.gdgmontreal.com/en/)
+<!-- SPEAKING-SESSIONS-LIST:END -->
+
+**More Engagements**: [![Website](https://img.shields.io/badge/Read%20More-orange.svg?style=for-the-badge)](https://www.shahtech.info/speaking)
 
 ---
 
-## GitHub Stats
+## Latest Blog Posts
 
-![](http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=busycaesar&theme=cobalt2)
+<!-- BLOG-POST-LIST:START -->
 
-![My skyline](https://raw.githubusercontent.com/busycaesar/busycaesar/output/skyline.svg)
+- [How DevFests helped me shape my career?](https://dev.to/busycaesar/how-devfests-helped-me-shape-my-career-n2p)
+- [Cracking the Databricks Generative AI Engineer Certification](https://dev.to/busycaesar/cracking-the-databricks-generative-ai-engineer-certification-10ga)
+- [Hands-on: Azure AI Search &amp; AI Foundry for RAG](https://dev.to/busycaesar/hands-on-azure-ai-search-ai-foundry-for-rag-3i9g)
+- [5 AI Agent Design Patterns Every Developer Needs to Know](https://dev.to/busycaesar/5-ai-agent-design-patterns-every-developer-needs-to-know-1n5l)
+- [Chunking for context: 6 Strategies Every AI Engineer Should Know](https://dev.to/busycaesar/chunking-for-context-6-strategies-every-ai-engineer-should-know-40aa)
+<!-- BLOG-POST-LIST:END -->
+
+**More Posts**: [![Dev.to](https://img.shields.io/badge/Dev.to-black.svg?style=for-the-badge)](https://dev.to/busycaesar)
+
+---
+
+## Latest YouTube Videos
+
+<!-- YOUTUBE-VIDEOS-LIST:START -->
+
+- [I Built a Harness for My AI Coding Agent. Here’s How It Works.](https://www.youtube.com/watch?v=-U0icoTyxB0)
+- [How LoRA reduce the trainable parameters by a significant number! #Finetuning #LLMs #AIEngineering](https://www.youtube.com/shorts/rww9w4iE-kg)
+- [Model Merging #finetuning #largelanguagemodels #generativeai #aiengineering #artificialintelligence](https://www.youtube.com/shorts/DNEx2Z_q6h0)
+- [Multi-task Finetuning #finetuning #generativeai #aiengineering #artificialintelligence](https://www.youtube.com/shorts/2ueHxx6ltVc)
+- [Multi-LoRA Serving through LoRA Adapter #finetuning #aiengineering #artificialintelligence](https://www.youtube.com/shorts/Kn_qqyZp9pM)
+<!-- YOUTUBE-VIDEOS-LIST:END -->
+
+**More Videos**: [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?style=for-the-badge&logo=YouTube&logoColor=white)](https://youtube.com/@busycaesar)
 
 ---
 
@@ -73,38 +122,8 @@ Always-Readme is a GitHub Action that uses AI to automatically keep your README.
 
 ---
 
-## Latest Speaking Engagements
+## GitHub Stats
 
-<!-- SPEAKING-SESSIONS-LIST:START -->
-- [DeveloperWeek 2027](https://www.developerweek.com/) ![upcoming](assets/blinking-upcoming.svg)
-- [Gen AI and Agentic AI - Full day Hands on Workshop with Certificate](https://gdg.community.dev/events/details/google-gdg-cloud-toronto-presents-gen-ai-and-agentic-ai-full-day-hands-on-workshop-with-certificate/)
-- [TechTalk (In-Person) - November 2026](https://guild.host/events/techtalk-inperson-november-mdyshj)
-- [DevFest Toronto: Build, Secure, Scale: Developers and Builders in the Agentic Era](http://gdg.community.dev/events/details/google-gdg-toronto-presents-devfest-toronto-build-secure-scale-developers-and-builders-in-the-agentic-era-1/cohost-gdg-toronto/)
-- [DevFest MTL '26](https://devfest.gdgmontreal.com/en/)
-<!-- SPEAKING-SESSIONS-LIST:END -->
+![Summary Card](http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=busycaesar&theme=cobalt2)
 
-**More Engagements**: [![Website](https://img.shields.io/badge/Read%20More-orange.svg?style=for-the-badge)](https://www.shahtech.info/speaking)
-
-## Latest Blog Posts
-
-<!-- BLOG-POST-LIST:START -->
-- [How DevFests helped me shape my career?](https://dev.to/busycaesar/how-devfests-helped-me-shape-my-career-n2p)
-- [Cracking the Databricks Generative AI Engineer Certification](https://dev.to/busycaesar/cracking-the-databricks-generative-ai-engineer-certification-10ga)
-- [Hands-on: Azure AI Search &amp; AI Foundry for RAG](https://dev.to/busycaesar/hands-on-azure-ai-search-ai-foundry-for-rag-3i9g)
-- [5 AI Agent Design Patterns Every Developer Needs to Know](https://dev.to/busycaesar/5-ai-agent-design-patterns-every-developer-needs-to-know-1n5l)
-- [Chunking for context: 6 Strategies Every AI Engineer Should Know](https://dev.to/busycaesar/chunking-for-context-6-strategies-every-ai-engineer-should-know-40aa)
-<!-- BLOG-POST-LIST:END -->
-
-**More Posts**: [![Dev.to](https://img.shields.io/badge/Dev.to-black.svg?style=for-the-badge)](https://dev.to/busycaesar)
-
-## Latest YouTube Videos
-
-<!-- YOUTUBE-VIDEOS-LIST:START -->
-- [I Built a Harness for My AI Coding Agent. Here’s How It Works.](https://www.youtube.com/watch?v=-U0icoTyxB0)
-- [How LoRA reduce the trainable parameters by a significant number! #Finetuning #LLMs #AIEngineering](https://www.youtube.com/shorts/rww9w4iE-kg)
-- [Model Merging #finetuning #largelanguagemodels #generativeai #aiengineering #artificialintelligence](https://www.youtube.com/shorts/DNEx2Z_q6h0)
-- [Multi-task Finetuning #finetuning #generativeai #aiengineering #artificialintelligence](https://www.youtube.com/shorts/2ueHxx6ltVc)
-- [Multi-LoRA Serving through LoRA Adapter #finetuning #aiengineering #artificialintelligence](https://www.youtube.com/shorts/Kn_qqyZp9pM)
-<!-- YOUTUBE-VIDEOS-LIST:END -->
-
-**More Videos**: [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?style=for-the-badge&logo=YouTube&logoColor=white)](https://youtube.com/@busycaesar)
+![My skyline](https://raw.githubusercontent.com/busycaesar/busycaesar/output/skyline.svg)
