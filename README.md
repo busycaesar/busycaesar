@@ -84,7 +84,6 @@ Always-Readme is a GitHub Action that uses AI to automatically keep your README.
 ## Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
-
 - [How DevFests helped me shape my career?](https://dev.to/busycaesar/how-devfests-helped-me-shape-my-career-n2p)
 - [Cracking the Databricks Generative AI Engineer Certification](https://dev.to/busycaesar/cracking-the-databricks-generative-ai-engineer-certification-10ga)
 - [Hands-on: Azure AI Search &amp; AI Foundry for RAG](https://dev.to/busycaesar/hands-on-azure-ai-search-ai-foundry-for-rag-3i9g)
