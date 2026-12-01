@@ -70,7 +70,6 @@ Always-Readme is a GitHub Action that uses AI to automatically keep your README.
 ## Latest Speaking Engagements
 
 <!-- SPEAKING-SESSIONS-LIST:START -->
-
 - [DeveloperWeek 2027](https://www.developerweek.com/) ![upcoming](assets/blinking-upcoming.svg)
 - [Gen AI and Agentic AI - Full day Hands on Workshop with Certificate](https://gdg.community.dev/events/details/google-gdg-cloud-toronto-presents-gen-ai-and-agentic-ai-full-day-hands-on-workshop-with-certificate/)
 - [TechTalk (In-Person) - November 2026](https://guild.host/events/techtalk-inperson-november-mdyshj)
