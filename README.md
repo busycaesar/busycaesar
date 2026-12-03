@@ -7,7 +7,7 @@
 ╚═════╝ ╚══════╝  ╚═══╝       ╚════╝ ╚═╝    ╚══════╝╚═╝  ╚═╝╚═╝  ╚═╝╚═╝  ╚═╝
 </pre>
 
-AI-First SWE [@TribalScale](tribalscale.com), Writer [@freeCodeCamp](freecodecamp.org) [@Dev.to](dev.to), Tech Speaker
+AI-First SWE [@TribalScale](https://tribalscale.com), Writer [@freeCodeCamp](https://freecodecamp.org) [@Dev.to](https://dev.to), Tech Speaker
 
 [![Twitter](https://img.shields.io/badge/Twitter-%231DA1F2.svg?style=for-the-badge&logo=Twitter&logoColor=white)](https://twitter.com/busycaesar)
 [![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/busycaesar)
