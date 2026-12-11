@@ -73,10 +73,10 @@ Always-Readme is a GitHub Action that uses AI to automatically keep your README.
 
 <!-- SPEAKING-SESSIONS-LIST:START -->
 - [DeveloperWeek 2027](https://www.developerweek.com/) ![upcoming](assets/blinking-upcoming.svg)
+- [Google Developer Group DevFest Toronto 2026](https://gdg.community.dev/events/details/google-gdg-cloud-toronto-presents-google-developer-group-devfest-toronto-2026/) ![upcoming](assets/blinking-upcoming.svg)
 - [Gen AI and Agentic AI - Full day Hands on Workshop with Certificate](https://gdg.community.dev/events/details/google-gdg-cloud-toronto-presents-gen-ai-and-agentic-ai-full-day-hands-on-workshop-with-certificate/)
 - [TechTalk (In-Person) - November 2026](https://guild.host/events/techtalk-inperson-november-mdyshj)
 - [DevFest Toronto: Build, Secure, Scale: Developers and Builders in the Agentic Era](http://gdg.community.dev/events/details/google-gdg-toronto-presents-devfest-toronto-build-secure-scale-developers-and-builders-in-the-agentic-era-1/cohost-gdg-toronto/)
-- [DevFest MTL '26](https://devfest.gdgmontreal.com/en/)
 <!-- SPEAKING-SESSIONS-LIST:END -->
 
 **More Engagements**: [![Website](https://img.shields.io/badge/Read%20More-orange.svg?style=for-the-badge)](https://www.shahtech.info/speaking)
