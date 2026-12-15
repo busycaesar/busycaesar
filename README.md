@@ -100,11 +100,11 @@ Always-Readme is a GitHub Action that uses AI to automatically keep your README.
 ## Latest YouTube Videos
 
 <!-- YOUTUBE-VIDEOS-LIST:START -->
+- [My Desk Setup Tour 2026 #desksetup #setuptour #macbook #deskaccessories](https://www.youtube.com/shorts/B-hLor0mWBY)
 - [2027 Goals: LLMs, Open Source &amp; Speaking #softwareengineer #GDE #goals](https://www.youtube.com/shorts/_zkC4fNnGRw)
 - [My 2027 Goals as a Software Engineer](https://www.youtube.com/watch?v=yp79lOfaBoY)
 - [I Redesigned My Developer Portfolio Website](https://www.youtube.com/watch?v=CbtSivyNR4s)
 - [Harness #llm #agenticai #aiagents #claude](https://www.youtube.com/shorts/hLmNRZpe9CI)
-- [I Built a Harness for My AI Coding Agent. Here’s How It Works.](https://www.youtube.com/watch?v=-U0icoTyxB0)
 <!-- YOUTUBE-VIDEOS-LIST:END -->
 
 **More Videos**: [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?style=for-the-badge&logo=YouTube&logoColor=white)](https://youtube.com/@busycaesar)
